@@ -1,9 +1,9 @@
-# Welcome to MiCM Summer-2023 Introduction to Machine Learning with Pyton Workshop!
+# Welcome to MiCM Summer-2025 Introduction to Machine Learning with Pyton Workshop!
 
 Workshop Schedule:
-* **Aug 10th, ML Time <3** (1.00 - 5.00 pm) @550 Sherbrooke, room:189
-* Instructor: Tugce Gurbuz
-* T.A.: Younes Valibeigi
+* **July 29th 2025, ML Time <3** (9.00 - 1.00 pm) @Room EDUC133 in the Education Building
+* Instructor: Khady Diagne
+* T.A.: Zhe Xie
 
 ### Pre-workshop Study Material - Introduction to Google Colab Basics And Pytorch
 * *Learn state of art ML library*
